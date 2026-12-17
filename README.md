@@ -1,16 +1,13 @@
-## Hi there 👋
+<p align="center">
+  <img src="github-profile-banner-order-flow-footprint.png" alt="فك شفرة السوق والأوردر فلو" width="100%">
+</p>
 
-<!--
-**waelmouner/waelmouner** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">فك شفرة السوق والأوردر فلو</h1>
 
-Here are some ideas to get you started:
+<p align="center">
+  <strong>Order Flow • Footprint • Crypto Perpetual Futures</strong>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+بنشتغل هنا على أدوات عملية للمضاربين، بمنهج Wyckoff أساسًا، وبنستخدم Order Flow وFootprint عشان نشوف مين بيضغط فعلًا عند الأماكن المهمة.
+
+المشروع الحالي قيد التطوير: **Crypto Perpetual Order Flow & Footprint Scanner** لقراءة بيانات العقود الدائمة للعملات الرقمية وترجيح الاتجاه من 8 لوحات.
